@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Kabelo
+
+I'm learning cybersecurity through hands-on projects.
+
+## Current project
+Building a detection lab with Windows Server, Windows 10, Ubuntu, and Wazuh.
+
+## Learning
+SIEM • Log analysis • Threat detection • MITRE ATT&CK
 
 <!--
 **kabelomphogo12/Kabelomphogo12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
